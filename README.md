@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=250&section=header&text=Hi%20there,%20I'm%20Shabber!&fontSize=55&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%2FML%20Enthusiast%20%7C%20Open%20Source%20Builder&descAlignY=56&descAlign=50"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=250&section=header&text=Hi%20there,%20I'm%20Shabber!&fontSize=55&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20%26%20Mobile%20Developer%20%7C%20AI%2FML%20Enthusiast%20%7C%20Open%20Source%20Builder&descAlignY=56&descAlign=50"/>
 </div>
 
 <div align="center">
@@ -14,12 +14,35 @@
 
 ### 👨‍💻 About Me
 
-- 🎓 Completed studying at **Parul University** — pursuing excellence in software engineering
-- 🌱 Deep diving into **Backend Development** to become a complete Full-Stack wizard
-- 🚀 Building **Codegnan Student Portal** — a premium LMS dashboard with AI integration
-- 👯 Looking to collaborate on exciting projects with **Startup Companies**
-- 💬 Ask me about: **Web Development, Backend systems, and bringing UI/UX to life**
-- 📫 Connect on **[LinkedIn](https://www.linkedin.com/in/shabber-hussain-0895711ab/)** or **[Facebook](https://www.facebook.com/shabber.hussain.33633)**
+- 🎓 Computer Science graduate from **Parul University** — focused on building practical, production-grade software
+- 📱 Building **cross-platform mobile & Android apps** with **React Native, Expo, TypeScript, and Kotlin**
+- 🌐 Architecting **full-stack web & backend systems** with **Node.js, Express, Python, Flask, PostgreSQL, and MySQL**
+- 🤖 Exploring **Applied AI/ML** — explainable ML (SHAP/XGBoost), real-time voice cloning, and AI-assisted analytics
+- 🤝 Open to collaborating with **startups and engineering teams** on impactful products
+- 📫 Connect with me on **[LinkedIn](https://www.linkedin.com/in/shabber-hussain-0895711ab/)** or **[Facebook](https://www.facebook.com/shabber.hussain.33633)**
+
+---
+
+### 🚀 Featured Projects
+
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| **[ConsisTrack (`todo-clock-notes`)](https://github.com/Shabber10/todo-clock-notes)** | Smart productivity, habit, goal & time-tracking Android app with native full-screen alarms, Pomodoro focus mode, and app-blocking | `React Native` `Expo` `TypeScript` `Kotlin` `SQLite` |
+| **[StockSense India](https://github.com/Shabber10/StockSence_India)** | Full-stack financial analytics dashboard delivering real-time NSE India quotes, news & AI trading signals for 2,360+ companies | `Python` `Analytics` `AI` |
+| **[Hospital Management System](https://github.com/Shabber10/hospital-management-system)** | Full-stack HMS with role-based dashboards and OTP email authentication | `TypeScript` `React` `Node.js` `Express` `PostgreSQL` |
+| **[NeuralClone AI](https://github.com/Shabber10/NeuralClone-AI)** | Cyberpunk real-time voice cloning studio | `Python` `AI/ML` |
+| **[Interpretable AI (SHAP)](https://github.com/Shabber10/interpretable-ai-shap-framework)** | Explainable ML framework using SHAP values on loan prediction data | `Python` `Flask` `XGBoost` `SHAP` |
+| **[Codegnan Student Portal](https://github.com/Shabber10/codegnan-student-portal)** | Student LMS Portal with Apple-inspired pastel theme and interactive animations | `HTML` `CSS` `UI/UX` |
+
+---
+
+### 📚 Study Guides & Open-Source Resources
+
+- **[ALL-PYQ-Papers](https://github.com/Shabber10/ALL-PYQ-Papers)** — Curated archive of State Board, CBSE, JEE, UPSC-CSE, CAPF, CDS, and NDA previous year question papers
+- **[PYTHON](https://github.com/Shabber10/PYTHON)** — Complete Python notes from scratch
+- **[FLASK](https://github.com/Shabber10/FLASK)** — Flask fundamentals, routing, templates, APIs, and database integration
+- **[DSA-in-Python](https://github.com/Shabber10/DSA-in-Python)** — Data Structures & Algorithms implemented in Python
+- **[MySQL](https://github.com/Shabber10/MySQL)** — Comprehensive MySQL notes covering setup, constraints, CRUD, and advanced queries
 
 ---
 
@@ -27,13 +50,30 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,express,python,flask,mysql" />
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,vite,nodejs,express" />
   </a>
 </p>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,postman,figma,kotlin,postgresql,bootstrap,tailwind" />
+    <img src="https://skillicons.dev/icons?i=python,flask,django,kotlin,androidstudio,sqlite,postgres,mysql,git,github" />
   </a>
+</p>
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=vscode,linux,postman,figma,bootstrap" />
+  </a>
+</p>
+
+---
+
+### 📊 GitHub Analytics
+
+<p align="center">
+  <img src="./github-stats/stats.svg" alt="Shabber's GitHub Stats" height="175" />
+  <img src="./github-stats/streak.svg" alt="Shabber's GitHub Streak" height="175" />
+</p>
+<p align="center">
+  <img src="./github-stats/langs.svg" alt="Top Languages" height="175" />
 </p>
 
 ---
@@ -65,7 +105,6 @@
   <a href="https://developers.google.com/profile/badges/community/forums/user/looker" title="Looker forums user">
     <img src="https://developers.google.com/static/profile/badges/community/forums/user/looker/badge.svg" width="95" height="95" alt="Looker forums user">
   </a>
- 
 </p>
 
 ---
@@ -77,4 +116,3 @@
     <img src="https://holopin.me/shabber10" alt="An image of @shabber10's Holopin badges, which is a link to view their full Holopin profile" />
   </a>
 </p>
-
