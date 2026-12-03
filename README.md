@@ -14,12 +14,13 @@
 
 ### 👨‍💻 About Me
 
-- 🎓 Computer Science graduate from **Parul University** — focused on building practical, production-grade software
-- 📱 Building **cross-platform mobile & Android apps** with **React Native, Expo, TypeScript, and Kotlin**
-- 🌐 Architecting **full-stack web & backend systems** with **Node.js, Express, Python, Flask, PostgreSQL, and MySQL**
-- 🤖 Exploring **Applied AI/ML** — explainable ML (SHAP/XGBoost), real-time voice cloning, and AI-assisted analytics
-- 🤝 Open to collaborating with **startups and engineering teams** on impactful products
-- 📫 Connect with me on **[LinkedIn](https://www.linkedin.com/in/shabber-hussain-0895711ab/)** or **[Facebook](https://www.facebook.com/shabber.hussain.33633)**
+- 🎓 **B.Tech in Computer Science (AI & Data Science)** — **Parul University**, Vadodara, Gujarat *(2022–2026)*
+- 🏢 **Test Automation Intern** at **SoC Optimum Private Limited (Ropods)** *(Jan–Apr 2026)* — built an *AI-Powered Framework for Rule-Based Test Data Generation in Mobile Applications* using Gemini, Claude & Antigravity APIs
+- 📱 Building **Android & cross-platform mobile apps** with **React Native, Expo, TypeScript, Kotlin, and SQLite**
+- 🌐 Architecting **full-stack web & backend systems** with **React, Next.js, Node.js, Express, Python, Flask, PostgreSQL, and MySQL**
+- 🤖 Exploring **Applied AI/ML & Explainability** — SHAP/XGBoost interpretability, real-time voice cloning, and AI-assisted financial analytics
+- 📍 Based in **Kurnool, AP / Vadodara, GJ, India** — open to **Full-Stack, Mobile, AI/ML, and Automation Engineering** roles & startup collaborations
+- 📫 Connect on **[LinkedIn](https://www.linkedin.com/in/shabber-hussain-0895711ab/)** • **[Facebook](https://www.facebook.com/shabber.hussain.33633)** • **[Portfolio](https://github.com/Shabber10/portfolio)**
 
 ---
 
