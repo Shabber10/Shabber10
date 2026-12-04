@@ -28,7 +28,7 @@
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| **[ConsisTrack (`todo-clock-notes`)](https://github.com/Shabber10/todo-clock-notes)** | Smart productivity, habit, goal & time-tracking Android app with native full-screen alarms, Pomodoro focus mode, and app-blocking | `React Native` `Expo` `TypeScript` `Kotlin` `SQLite` |
+| **[ConsisTrack (`todo-clock-notes`)](https://github.com/Shabber10/todo-clock-notes)** | Smart productivity, habit, goal & time-tracking Android app with native full-screen alarms, Pomodoro focus mode, app-blocking, and Excel schedule sync ([Download APK](https://github.com/Shabber10/todo-clock-notes/raw/main/apk/ConsisTrack-v2.0.apk)) | `React Native` `Expo` `TypeScript` `Kotlin` `SQLite` |
 | **[StockSense India](https://github.com/Shabber10/StockSence_India)** | Full-stack financial analytics dashboard delivering real-time NSE India quotes, news & AI trading signals for 2,360+ companies | `Python` `Analytics` `AI` |
 | **[Hospital Management System](https://github.com/Shabber10/hospital-management-system)** | Full-stack HMS with role-based dashboards and OTP email authentication | `TypeScript` `React` `Node.js` `Express` `PostgreSQL` |
 | **[NeuralClone AI](https://github.com/Shabber10/NeuralClone-AI)** | Cyberpunk real-time voice cloning studio | `Python` `AI/ML` |
