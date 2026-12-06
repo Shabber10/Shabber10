@@ -67,14 +67,11 @@
 
 ---
 
-### 📊 GitHub Analytics
+### GitHub Activity
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Shabber10&theme=tokyonight" alt="Shabber's GitHub Profile Summary" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Shabber10&theme=tokyonight&hide_border=true" alt="Shabber's GitHub Streak" height="175" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Shabber10&theme=tokyonight" alt="Top Languages by Repo" height="175" />
+  <img src="https://streak-stats.demolab.com/?user=Shabber10&background=0D1117&border=30363D&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E&border_radius=8" alt="Shabber's GitHub Streak" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Shabber10&theme=github_dark" alt="Top Languages by Repo" height="165" />
 </p>
 
 ---
