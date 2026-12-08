@@ -1,24 +1,64 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230" fill="none" role="img" aria-label="Shabber Hussain — Python Full-Stack Developer and AI Enthusiast">
   <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0f172a" />
-      <stop offset="50%" stop-color="#1e1b4b" />
-      <stop offset="100%" stop-color="#312e81" />
+    <linearGradient id="coastalBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B4F6C" />
+      <stop offset="18%" stop-color="#14919B" />
+      <stop offset="34%" stop-color="#E0F2FE" />
+      <stop offset="72%" stop-color="#F8FAFC" />
+      <stop offset="100%" stop-color="#FDE68A" stop-opacity="0.72" />
     </linearGradient>
-    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38bdf8" />
-      <stop offset="50%" stop-color="#818cf8" />
-      <stop offset="100%" stop-color="#c084fc" />
+    <linearGradient id="oceanWave1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#064E6B" />
+      <stop offset="100%" stop-color="#0D9488" />
     </linearGradient>
   </defs>
-  <rect width="900" height="200" rx="14" fill="url(#bg)" />
-  <path d="M0 155 Q 225 120 450 155 T 900 145 L 900 200 L 0 200 Z" fill="#6366f1" fill-opacity="0.16" />
-  <path d="M0 172 Q 250 145 500 172 T 900 165 L 900 200 L 0 200 Z" fill="#38bdf8" fill-opacity="0.12" />
-  <text x="450" y="92" text-anchor="middle" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="42" font-weight="700" fill="#f8fafc">
-    Hi there, I'm Shabber!
+
+  <!-- Main rounded card -->
+  <rect width="900" height="230" rx="14" fill="url(#coastalBg)" stroke="#CBD5E1" stroke-width="1" />
+
+  <!-- Left ocean wave accent -->
+  <path d="M 0 0 L 205 0 C 175 65, 225 125, 160 185 C 125 212, 90 222, 65 230 L 0 230 Z" fill="url(#oceanWave1)" fill-opacity="0.92" />
+  <path d="M 0 35 C 75 75, 155 120, 120 230 L 0 230 Z" fill="#0F2A43" fill-opacity="0.32" />
+  <path d="M 185 0 C 155 70, 210 130, 145 190 C 115 215, 85 224, 65 230" stroke="#E0F2FE" stroke-width="3" stroke-opacity="0.75" fill="none" />
+
+  <!-- Bottom subtle horizon wave -->
+  <path d="M 140 212 Q 520 194 900 210 L 900 230 L 140 230 Z" fill="#0D9488" fill-opacity="0.12" />
+
+  <!-- Eyebrow with lines -->
+  <line x1="265" y1="36" x2="320" y2="36" stroke="#0F2A43" stroke-width="1.2" stroke-opacity="0.7" />
+  <text x="535" y="40" text-anchor="middle" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="2.2" fill="#0F2A43">
+    PYTHON FULL-STACK DEVELOPER  |  AI ENTHUSIAST
   </text>
-  <rect x="250" y="108" width="400" height="3" rx="1.5" fill="url(#accent)" />
-  <text x="450" y="138" text-anchor="middle" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="500" fill="#cbd5e1">
-    Full-Stack &amp; Mobile Developer  •  AI/ML Enthusiast  •  Open Source Builder
+  <line x1="750" y1="36" x2="805" y2="36" stroke="#0F2A43" stroke-width="1.2" stroke-opacity="0.7" />
+
+  <!-- Main Headline -->
+  <text x="535" y="78" text-anchor="middle" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="27" font-weight="700" fill="#0F2A43">
+    Building Practical &amp; Scalable
+  </text>
+  <text x="455" y="112" text-anchor="middle" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="27" font-weight="700" fill="#0F2A43">
+    Solutions with
+  </text>
+  <text x="630" y="112" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="30" font-weight="700" fill="#0D9488">
+    Technology
+  </text>
+  <path d="M 552 121 Q 630 116 708 120" stroke="#0D9488" stroke-width="2.5" stroke-linecap="round" fill="none" />
+
+  <!-- 4 Capability Pillars -->
+  <g font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0F2A43">
+    <text x="295" y="154" text-anchor="middle">Full-Stack Dev</text>
+    <line x1="362" y1="142" x2="362" y2="158" stroke="#94A3B8" stroke-width="1" />
+    <text x="435" y="154" text-anchor="middle">Python &amp; Flask</text>
+    <line x1="508" y1="142" x2="508" y2="158" stroke="#94A3B8" stroke-width="1" />
+    <text x="585" y="154" text-anchor="middle">AI / ML Apps</text>
+    <line x1="660" y1="142" x2="660" y2="158" stroke="#94A3B8" stroke-width="1" />
+    <text x="735" y="154" text-anchor="middle">Problem Solving</text>
+  </g>
+
+  <!-- Contact Pill -->
+  <rect x="335" y="175" width="400" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.88" stroke="#0F2A43" stroke-width="1.2" />
+  <rect x="335" y="175" width="42" height="30" rx="15" fill="#0F2A43" />
+  <text x="356" y="194" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#FFFFFF">@</text>
+  <text x="552" y="194" text-anchor="middle" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#0F2A43">
+    shabberhussain934@gmail.com  •  github.com/Shabber10
   </text>
 </svg>

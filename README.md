@@ -4,9 +4,9 @@
 
 <div align="center">
 
-  ![Profile Views](https://komarev.com/ghpvc/?username=Shabber10&style=for-the-badge&color=6e40c9&label=PROFILE+VIEWS)
-  [![GitHub followers](https://img.shields.io/github/followers/Shabber10?style=for-the-badge&color=6e40c9&labelColor=0D1117&label=Followers)](https://github.com/Shabber10?tab=followers)
-  [![GitHub User's stars](https://img.shields.io/github/stars/Shabber10?style=for-the-badge&color=6e40c9&labelColor=0D1117&label=Total%20Stars)](https://github.com/Shabber10)
+  ![Profile Views](https://komarev.com/ghpvc/?username=Shabber10&style=for-the-badge&color=0D9488&label=PROFILE+VIEWS)
+  [![GitHub followers](https://img.shields.io/github/followers/Shabber10?style=for-the-badge&color=0D9488&labelColor=0F2A43&label=Followers)](https://github.com/Shabber10?tab=followers)
+  [![GitHub User's stars](https://img.shields.io/github/stars/Shabber10?style=for-the-badge&color=0D9488&labelColor=0F2A43&label=Total%20Stars)](https://github.com/Shabber10)
 
 </div>
 
@@ -70,8 +70,8 @@
 ### GitHub Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Shabber10&background=0D1117&border=30363D&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E&border_radius=8" alt="Shabber's GitHub Streak" height="165" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Shabber10&theme=github_dark" alt="Top Languages by Repo" height="165" />
+  <img src="https://streak-stats.demolab.com/?user=Shabber10&background=0F2A43&border=0D9488&stroke=1E3A5F&ring=14B8A6&fire=F59E0B&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=14B8A6&sideLabels=CBD5E1&dates=94A3B8&border_radius=10" alt="Shabber's GitHub Streak" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Shabber10&theme=ocean_dark" alt="Top Languages by Repo" height="165" />
 </p>
 
 ---
