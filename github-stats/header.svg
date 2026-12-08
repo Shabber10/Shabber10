@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200" fill="none">
+  <!-- Theme 1/20: Oceanic Teal -->
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0F2A43" />
@@ -12,13 +13,13 @@
     </linearGradient>
   </defs>
   <rect width="900" height="200" rx="14" fill="url(#bg)" />
-  <path d="M0 155 Q 225 120 450 155 T 900 145 L 900 200 L 0 200 Z" fill="#14B8A6" fill-opacity="0.18" />
-  <path d="M0 172 Q 250 145 500 172 T 900 165 L 900 200 L 0 200 Z" fill="#FDE68A" fill-opacity="0.14" />
+  <path d="M0 155 Q 225 120 450 155 T 900 145 L 900 200 L 0 200 Z" fill="#2DD4BF" fill-opacity="0.16" />
+  <path d="M0 172 Q 250 145 500 172 T 900 165 L 900 200 L 0 200 Z" fill="#FDE68A" fill-opacity="0.13" />
   <text x="450" y="92" text-anchor="middle" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="42" font-weight="700" fill="#F8FAFC">
     Hi there, I'm Shabber!
   </text>
   <rect x="250" y="108" width="400" height="3" rx="1.5" fill="url(#accent)" />
-  <text x="450" y="138" text-anchor="middle" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="500" fill="#E0F2FE">
+  <text x="450" y="138" text-anchor="middle" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="500" fill="#E2E8F0">
     Full-Stack &amp; Mobile Developer  •  AI/ML Enthusiast  •  Open Source Builder
   </text>
 </svg>
