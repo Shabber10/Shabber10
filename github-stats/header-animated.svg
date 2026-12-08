@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200" fill="none">
+  <defs>
+    <clipPath id="cardClip">
+      <rect width="900" height="200" rx="14" />
+    </clipPath>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7DD3FC">
+        <animate attributeName="stop-color" values="#7DD3FC;#F9A8D4;#86EFAC;#FDE047;#67E8F9;#BEF264;#FDA4AF;#93C5FD;#FDBA74;#5EEAD4;#FDE68A;#F9A8D4;#A5F3FC;#D8B4FE;#86EFAC;#7DD3FC;#6EE7B7;#FCA5A5;#C4B5FD;#F9A8D4;#7DD3FC" dur="200s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="50%" stop-color="#34D399">
+        <animate attributeName="stop-color" values="#34D399;#A78BFA;#22D3EE;#FB923C;#818CF8;#34D399;#F472B6;#67E8F9;#F472B6;#38BDF8;#4ADE80;#FB923C;#60A5FA;#F472B6;#FDE047;#A78BFA;#2DD4BF;#FCD34D;#67E8F9;#38BDF8;#34D399" dur="200s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#F472B6">
+        <animate attributeName="stop-color" values="#F472B6;#38BDF8;#FACC15;#F43F5E;#E879F9;#38BDF8;#C084FC;#4ADE80;#818CF8;#A78BFA;#22D3EE;#FACC15;#F472B6;#FB7185;#FB923C;#F472B6;#60A5FA;#4ADE80;#34D399;#BEF264;#F472B6" dur="200s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7">
+        <animate attributeName="stop-color" values="#0284C7;#EC4899;#16A34A;#EA580C;#0891B2;#65A30D;#E11D48;#2563EB;#EA580C;#0D9488;#16A34A;#DB2777;#0284C7;#9333EA;#16A34A;#0284C7;#059669;#DC2626;#7C3AED;#DB2777;#0284C7" dur="200s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#DB2777">
+        <animate attributeName="stop-color" values="#DB2777;#2563EB;#0891B2;#E11D48;#C026D3;#0284C7;#7C3AED;#16A34A;#4F46E5;#7C3AED;#0891B2;#EA580C;#DB2777;#E11D48;#EA580C;#DB2777;#2563EB;#16A34A;#059669;#65A30D;#DB2777" dur="200s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="900" height="200" fill="url(#bg)" />
+
+    <!-- Moving Wave 1 -->
+    <path d="M 0 152 Q 225 115 450 152 T 900 152 T 1350 152 T 1800 152 L 1800 200 L 0 200 Z" fill="#0284C7" fill-opacity="0.28">
+      <animate attributeName="fill" values="#0284C7;#EC4899;#16A34A;#EA580C;#0891B2;#65A30D;#E11D48;#2563EB;#EA580C;#0D9488;#16A34A;#DB2777;#0284C7;#9333EA;#16A34A;#0284C7;#059669;#DC2626;#7C3AED;#DB2777;#0284C7" dur="200s" repeatCount="indefinite" />
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-900 0" dur="6s" repeatCount="indefinite" />
+    </path>
+
+    <!-- Moving Wave 2 (opposite phase / speed) -->
+    <path d="M 0 168 Q 225 138 450 168 T 900 168 T 1350 168 T 1800 168 L 1800 200 L 0 200 Z" fill="#DB2777" fill-opacity="0.32">
+      <animate attributeName="fill" values="#DB2777;#2563EB;#0891B2;#E11D48;#C026D3;#0284C7;#7C3AED;#16A34A;#4F46E5;#7C3AED;#0891B2;#EA580C;#DB2777;#E11D48;#EA580C;#DB2777;#2563EB;#16A34A;#059669;#65A30D;#DB2777" dur="200s" repeatCount="indefinite" />
+      <animateTransform attributeName="transform" type="translate" from="-900 0" to="0 0" dur="8s" repeatCount="indefinite" />
+    </path>
+
+    <!-- Crisp readable text -->
+    <text x="450" y="90" text-anchor="middle" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="42" font-weight="800" fill="#0B1120">
+      Hi there, I'm Shabber!
+    </text>
+    <rect x="240" y="106" width="420" height="4" rx="2" fill="url(#accent)" />
+    <text x="450" y="138" text-anchor="middle" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="700" fill="#0F172A">
+      Python Full-Stack Developer  •  AI/ML Enthusiast  •  Open Source Builder
+    </text>
+  </g>
+</svg>

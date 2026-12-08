@@ -1,5 +1,5 @@
-<div align="center">
-  <img src="./github-stats/header.svg" alt="Hi there, I'm Shabber!" width="100%" />
+﻿<div align="center">
+  <img src="./github-stats/header-animated.svg" alt="Hi there, I'm Shabber!" width="100%" />
 </div>
 
 <div align="center">
@@ -12,19 +12,19 @@
 
 ---
 
-### 👨‍💻 About Me
+### ðŸ‘¨â€ðŸ’» About Me
 
-- 🎓 **B.Tech in Computer Science (AI & Data Science)** — **Parul University**, Vadodara, Gujarat *(2022–2026)*
-- 🏢 **Test Automation Intern** at **SoC Optimum Private Limited (Ropods)** *(Jan–Apr 2026)* — built an *AI-Powered Framework for Rule-Based Test Data Generation in Mobile Applications* using Gemini, Claude & Antigravity APIs
-- 📱 Building **Android & cross-platform mobile apps** with **React Native, Expo, TypeScript, Kotlin, and SQLite**
-- 🌐 Architecting **full-stack web & backend systems** with **React, Next.js, Node.js, Express, Python, Flask, PostgreSQL, and MySQL**
-- 🤖 Exploring **Applied AI/ML & Explainability** — SHAP/XGBoost interpretability, real-time voice cloning, and AI-assisted financial analytics
-- 📍 Based in **Kurnool, AP / Vadodara, GJ, India** — open to **Full-Stack, Mobile, AI/ML, and Automation Engineering** roles & startup collaborations
-- 📫 Connect on **[LinkedIn](https://www.linkedin.com/in/shabber-hussain-0895711ab/)** • **[Facebook](https://www.facebook.com/shabber.hussain.33633)** • **[Portfolio](https://github.com/Shabber10/portfolio)**
+- ðŸŽ“ **B.Tech in Computer Science (AI & Data Science)** â€” **Parul University**, Vadodara, Gujarat *(2022â€“2026)*
+- ðŸ¢ **Test Automation Intern** at **SoC Optimum Private Limited (Ropods)** *(Janâ€“Apr 2026)* â€” built an *AI-Powered Framework for Rule-Based Test Data Generation in Mobile Applications* using Gemini, Claude & Antigravity APIs
+- ðŸ“± Building **Android & cross-platform mobile apps** with **React Native, Expo, TypeScript, Kotlin, and SQLite**
+- ðŸŒ Architecting **full-stack web & backend systems** with **React, Next.js, Node.js, Express, Python, Flask, PostgreSQL, and MySQL**
+- ðŸ¤– Exploring **Applied AI/ML & Explainability** â€” SHAP/XGBoost interpretability, real-time voice cloning, and AI-assisted financial analytics
+- ðŸ“ Based in **Kurnool, AP / Vadodara, GJ, India** â€” open to **Full-Stack, Mobile, AI/ML, and Automation Engineering** roles & startup collaborations
+- ðŸ“« Connect on **[LinkedIn](https://www.linkedin.com/in/shabber-hussain-0895711ab/)** â€¢ **[Facebook](https://www.facebook.com/shabber.hussain.33633)** â€¢ **[Portfolio](https://github.com/Shabber10/portfolio)**
 
 ---
 
-### 🚀 Featured Projects
+### ðŸš€ Featured Projects
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
@@ -37,17 +37,17 @@
 
 ---
 
-### 📚 Study Guides & Open-Source Resources
+### ðŸ“š Study Guides & Open-Source Resources
 
-- **[ALL-PYQ-Papers](https://github.com/Shabber10/ALL-PYQ-Papers)** — Curated archive of State Board, CBSE, JEE, UPSC-CSE, CAPF, CDS, and NDA previous year question papers
-- **[PYTHON](https://github.com/Shabber10/PYTHON)** — Complete Python notes from scratch
-- **[FLASK](https://github.com/Shabber10/FLASK)** — Flask fundamentals, routing, templates, APIs, and database integration
-- **[DSA-in-Python](https://github.com/Shabber10/DSA-in-Python)** — Data Structures & Algorithms implemented in Python
-- **[MySQL](https://github.com/Shabber10/MySQL)** — Comprehensive MySQL notes covering setup, constraints, CRUD, and advanced queries
+- **[ALL-PYQ-Papers](https://github.com/Shabber10/ALL-PYQ-Papers)** â€” Curated archive of State Board, CBSE, JEE, UPSC-CSE, CAPF, CDS, and NDA previous year question papers
+- **[PYTHON](https://github.com/Shabber10/PYTHON)** â€” Complete Python notes from scratch
+- **[FLASK](https://github.com/Shabber10/FLASK)** â€” Flask fundamentals, routing, templates, APIs, and database integration
+- **[DSA-in-Python](https://github.com/Shabber10/DSA-in-Python)** â€” Data Structures & Algorithms implemented in Python
+- **[MySQL](https://github.com/Shabber10/MySQL)** â€” Comprehensive MySQL notes covering setup, constraints, CRUD, and advanced queries
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### ðŸ› ï¸ Tech Stack & Tools
 
 <p align="center">
   <a href="https://skillicons.dev">
@@ -76,7 +76,7 @@
 
 ---
 
-### 🏆 Google Developer & Achievements Badges
+### ðŸ† Google Developer & Achievements Badges
 
 <p align="center">
   <!-- Google Cloud Innovator -->
@@ -107,7 +107,7 @@
 
 ---
 
-### 📌 Holopin Board
+### ðŸ“Œ Holopin Board
 
 <p align="center">
   <a href="https://holopin.io/@shabber10">
