@@ -1,12 +1,12 @@
 <div align="center">
-  <img src="./github-stats/header.svg" alt="Hi there, I'm Shabber!" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=250&section=header&text=Hi%20there,%20I'm%20Shabber!&fontSize=55&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%2FML%20Enthusiast%20%7C%20Open%20Source%20Builder&descAlignY=56&descAlign=50"/>
 </div>
 
 <div align="center">
 
-  ![Profile Views](https://komarev.com/ghpvc/?username=Shabber10&style=for-the-badge&color=0D9488&label=PROFILE+VIEWS)
-  [![GitHub followers](https://img.shields.io/github/followers/Shabber10?style=for-the-badge&color=0D9488&labelColor=0F2A43&label=Followers)](https://github.com/Shabber10?tab=followers)
-  [![GitHub User's stars](https://img.shields.io/github/stars/Shabber10?style=for-the-badge&color=0D9488&labelColor=0F2A43&label=Total%20Stars)](https://github.com/Shabber10)
+  ![Profile Views](https://komarev.com/ghpvc/?username=Shabber10&style=for-the-badge&color=6e40c9&label=PROFILE+VIEWS)
+  [![GitHub followers](https://img.shields.io/github/followers/Shabber10?style=for-the-badge&color=6e40c9&labelColor=0D1117&label=Followers)](https://github.com/Shabber10?tab=followers)
+  [![GitHub User's stars](https://img.shields.io/github/stars/Shabber10?style=for-the-badge&color=6e40c9&labelColor=0D1117&label=Total%20Stars)](https://github.com/Shabber10)
 
 </div>
 
