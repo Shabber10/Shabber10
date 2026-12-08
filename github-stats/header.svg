@@ -1,20 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200" fill="none">
-  <!-- Theme 1/20: Oceanic Teal -->
+  <!-- Theme 2/20: Midnight Indigo -->
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0F2A43" />
-      <stop offset="50%" stop-color="#0B4F6C" />
-      <stop offset="100%" stop-color="#0D9488" />
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="50%" stop-color="#1E1B4B" />
+      <stop offset="100%" stop-color="#312E81" />
     </linearGradient>
     <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#2DD4BF" />
-      <stop offset="50%" stop-color="#38BDF8" />
-      <stop offset="100%" stop-color="#FDE68A" />
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#C084FC" />
     </linearGradient>
   </defs>
   <rect width="900" height="200" rx="14" fill="url(#bg)" />
-  <path d="M0 155 Q 225 120 450 155 T 900 145 L 900 200 L 0 200 Z" fill="#2DD4BF" fill-opacity="0.16" />
-  <path d="M0 172 Q 250 145 500 172 T 900 165 L 900 200 L 0 200 Z" fill="#FDE68A" fill-opacity="0.13" />
+  <path d="M0 155 Q 225 120 450 155 T 900 145 L 900 200 L 0 200 Z" fill="#38BDF8" fill-opacity="0.16" />
+  <path d="M0 172 Q 250 145 500 172 T 900 165 L 900 200 L 0 200 Z" fill="#C084FC" fill-opacity="0.13" />
   <text x="450" y="92" text-anchor="middle" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="42" font-weight="700" fill="#F8FAFC">
     Hi there, I'm Shabber!
   </text>
