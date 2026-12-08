@@ -1,40 +1,51 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200" fill="none">
   <defs>
+    <clipPath id="cardClip">
+      <rect width="900" height="200" rx="14" />
+    </clipPath>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#E0F2FE">
-        <animate attributeName="stop-color" values="#E0F2FE;#DBEAFE;#D1FAE5;#EDE9FE;#FFE4E6;#CFFAFE;#DCFCE7;#FEF3C7;#F3E8FF;#CCFBF1;#FCE7F3;#FEF9C3;#E0E7FF;#FFEDD5;#E2E8F0;#FCE7F3;#A5F3FC;#ECFCCB;#C7D2FE;#FECDD3;#E0F2FE" dur="200s" repeatCount="indefinite" />
+      <stop offset="0%" stop-color="#7DD3FC">
+        <animate attributeName="stop-color" values="#7DD3FC;#F9A8D4;#86EFAC;#FDE047;#67E8F9;#BEF264;#FDA4AF;#93C5FD;#FDBA74;#5EEAD4;#FDE68A;#F9A8D4;#A5F3FC;#D8B4FE;#86EFAC;#7DD3FC;#6EE7B7;#FCA5A5;#C4B5FD;#F9A8D4;#7DD3FC" dur="200s" repeatCount="indefinite" />
       </stop>
-      <stop offset="50%" stop-color="#F0FDFA">
-        <animate attributeName="stop-color" values="#F0FDFA;#EFF6FF;#ECFDF5;#F5F3FF;#FFF1F2;#ECFEFF;#F0FDF4;#FFFBEB;#FAF5FF;#F0FDFA;#FDF2F8;#FEFCE8;#EEF2FF;#FFF7ED;#F1F5F9;#F8FAFC;#E0F2FE;#F7FEE7;#E0E7FF;#FFE4E6;#F0FDFA" dur="200s" repeatCount="indefinite" />
+      <stop offset="50%" stop-color="#34D399">
+        <animate attributeName="stop-color" values="#34D399;#A78BFA;#22D3EE;#FB923C;#818CF8;#34D399;#F472B6;#67E8F9;#F472B6;#38BDF8;#4ADE80;#FB923C;#60A5FA;#F472B6;#FDE047;#A78BFA;#2DD4BF;#FCD34D;#67E8F9;#38BDF8;#34D399" dur="200s" repeatCount="indefinite" />
       </stop>
-      <stop offset="100%" stop-color="#FEF3C7">
-        <animate attributeName="stop-color" values="#FEF3C7;#E0E7FF;#FFEDD5;#FCE7F3;#FEF3C7;#F0F9FF;#FEF9C3;#FFE4E6;#E0F2FE;#FEF9C3;#DBEAFE;#DCFCE7;#CFFAFE;#FEF3C7;#CCFBF1;#E0E7FF;#F0FDFA;#FEF3C7;#F5F3FF;#FFEDD5;#FEF3C7" dur="200s" repeatCount="indefinite" />
+      <stop offset="100%" stop-color="#F472B6">
+        <animate attributeName="stop-color" values="#F472B6;#38BDF8;#FACC15;#F43F5E;#E879F9;#38BDF8;#C084FC;#4ADE80;#818CF8;#A78BFA;#22D3EE;#FACC15;#F472B6;#FB7185;#FB923C;#F472B6;#60A5FA;#4ADE80;#34D399;#BEF264;#F472B6" dur="200s" repeatCount="indefinite" />
       </stop>
     </linearGradient>
     <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0D9488">
-        <animate attributeName="stop-color" values="#0D9488;#2563EB;#059669;#7C3AED;#E11D48;#0891B2;#16A34A;#D97706;#9333EA;#0D9488;#DB2777;#CA8A04;#4F46E5;#EA580C;#0F766E;#BE185D;#0284C7;#65A30D;#4338CA;#E11D48;#0D9488" dur="200s" repeatCount="indefinite" />
+      <stop offset="0%" stop-color="#0284C7">
+        <animate attributeName="stop-color" values="#0284C7;#EC4899;#16A34A;#EA580C;#0891B2;#65A30D;#E11D48;#2563EB;#EA580C;#0D9488;#16A34A;#DB2777;#0284C7;#9333EA;#16A34A;#0284C7;#059669;#DC2626;#7C3AED;#DB2777;#0284C7" dur="200s" repeatCount="indefinite" />
       </stop>
-      <stop offset="50%" stop-color="#0284C7">
-        <animate attributeName="stop-color" values="#0284C7;#4F46E5;#10B981;#EC4899;#FB7185;#06B6D4;#22C55E;#F59E0B;#A855F7;#14B8A6;#EC4899;#84CC16;#6366F1;#F97316;#475569;#6366F1;#0D9488;#10B981;#7C3AED;#F97316;#0284C7" dur="200s" repeatCount="indefinite" />
-      </stop>
-      <stop offset="100%" stop-color="#F59E0B">
-        <animate attributeName="stop-color" values="#F59E0B;#38BDF8;#FB923C;#6366F1;#F59E0B;#3B82F6;#EAB308;#F43F5E;#0EA5E9;#D97706;#3B82F6;#10B981;#06B6D4;#FBBF24;#0EA5E9;#EC4899;#38BDF8;#F59E0B;#3B82F6;#F59E0B;#F59E0B" dur="200s" repeatCount="indefinite" />
+      <stop offset="100%" stop-color="#DB2777">
+        <animate attributeName="stop-color" values="#DB2777;#2563EB;#0891B2;#E11D48;#C026D3;#0284C7;#7C3AED;#16A34A;#4F46E5;#7C3AED;#0891B2;#EA580C;#DB2777;#E11D48;#EA580C;#DB2777;#2563EB;#16A34A;#059669;#65A30D;#DB2777" dur="200s" repeatCount="indefinite" />
       </stop>
     </linearGradient>
   </defs>
-  <rect width="900" height="200" rx="14" fill="url(#bg)" stroke="#CBD5E1" stroke-width="1" />
-  <path d="M0 155 Q 225 120 450 155 T 900 145 L 900 200 L 0 200 Z" fill="#0D9488" fill-opacity="0.16">
-    <animate attributeName="fill" values="#0D9488;#2563EB;#059669;#7C3AED;#E11D48;#0891B2;#16A34A;#D97706;#9333EA;#0D9488;#DB2777;#CA8A04;#4F46E5;#EA580C;#0F766E;#BE185D;#0284C7;#65A30D;#4338CA;#E11D48;#0D9488" dur="200s" repeatCount="indefinite" />
-  </path>
-  <path d="M0 172 Q 250 145 500 172 T 900 165 L 900 200 L 0 200 Z" fill="#F59E0B" fill-opacity="0.16">
-    <animate attributeName="fill" values="#F59E0B;#38BDF8;#FB923C;#6366F1;#F59E0B;#3B82F6;#EAB308;#F43F5E;#0EA5E9;#D97706;#3B82F6;#10B981;#06B6D4;#FBBF24;#0EA5E9;#EC4899;#38BDF8;#F59E0B;#3B82F6;#F59E0B;#F59E0B" dur="200s" repeatCount="indefinite" />
-  </path>
-  <text x="450" y="92" text-anchor="middle" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="42" font-weight="700" fill="#0F2A43">
-    Hi there, I'm Shabber!
-  </text>
-  <rect x="250" y="108" width="400" height="3" rx="1.5" fill="url(#accent)" />
-  <text x="450" y="138" text-anchor="middle" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="600" fill="#334155">
-    Full-Stack &amp; Mobile Developer  •  AI/ML Enthusiast  •  Open Source Builder
-  </text>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="900" height="200" fill="url(#bg)" />
+
+    <!-- Moving Wave 1 -->
+    <path d="M 0 152 Q 225 115 450 152 T 900 152 T 1350 152 T 1800 152 L 1800 200 L 0 200 Z" fill="#0284C7" fill-opacity="0.28">
+      <animate attributeName="fill" values="#0284C7;#EC4899;#16A34A;#EA580C;#0891B2;#65A30D;#E11D48;#2563EB;#EA580C;#0D9488;#16A34A;#DB2777;#0284C7;#9333EA;#16A34A;#0284C7;#059669;#DC2626;#7C3AED;#DB2777;#0284C7" dur="200s" repeatCount="indefinite" />
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-900 0" dur="6s" repeatCount="indefinite" />
+    </path>
+
+    <!-- Moving Wave 2 (opposite phase / speed) -->
+    <path d="M 0 168 Q 225 138 450 168 T 900 168 T 1350 168 T 1800 168 L 1800 200 L 0 200 Z" fill="#DB2777" fill-opacity="0.32">
+      <animate attributeName="fill" values="#DB2777;#2563EB;#0891B2;#E11D48;#C026D3;#0284C7;#7C3AED;#16A34A;#4F46E5;#7C3AED;#0891B2;#EA580C;#DB2777;#E11D48;#EA580C;#DB2777;#2563EB;#16A34A;#059669;#65A30D;#DB2777" dur="200s" repeatCount="indefinite" />
+      <animateTransform attributeName="transform" type="translate" from="-900 0" to="0 0" dur="8s" repeatCount="indefinite" />
+    </path>
+
+    <!-- Crisp readable text -->
+    <text x="450" y="90" text-anchor="middle" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="42" font-weight="800" fill="#0B1120">
+      Hi there, I'm Shabber!
+    </text>
+    <rect x="240" y="106" width="420" height="4" rx="2" fill="url(#accent)" />
+    <text x="450" y="138" text-anchor="middle" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="700" fill="#0F172A">
+      Full-Stack &amp; Mobile Developer  •  AI/ML Enthusiast  •  Open Source Builder
+    </text>
+  </g>
 </svg>
