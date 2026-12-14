@@ -14,13 +14,14 @@
 
 ### 👨‍💻 About Me
 
-- 🎓 **B.Tech in Computer Science (AI & Data Science)** — **Parul University**, Vadodara, Gujarat *(2022–2026)*
-- 🏢 **Test Automation Intern** at **SoC Optimum Private Limited (Ropods)** *(Jan–Apr 2026)* — built an *AI-Powered Framework for Rule-Based Test Data Generation in Mobile Applications* using Gemini, Claude & Antigravity APIs
-- 📱 Building **Android & cross-platform mobile apps** with **React Native, Expo, TypeScript, Kotlin, and SQLite**
-- 🌐 Architecting **full-stack web & backend systems** with **React, Next.js, Node.js, Express, Python, Flask, PostgreSQL, and MySQL**
-- 🤖 Exploring **Applied AI/ML & Explainability** — SHAP/XGBoost interpretability, real-time voice cloning, and AI-assisted financial analytics
-- 📍 Based in **Kurnool, AP / Vadodara, GJ, India** — open to **Full-Stack, Mobile, AI/ML, and Automation Engineering** roles & startup collaborations
-- 📫 Connect on **[LinkedIn](https://www.linkedin.com/in/shabber-hussain-0895711ab/)** • **[Facebook](https://www.facebook.com/shabber.hussain.33633)** • **[Portfolio](https://github.com/Shabber10/portfolio)**
+- 🎓 **B.Tech in Computer Science & Engineering** — **Parul University**, Vadodara, Gujarat *(2022–2026 · CGPA 7.26, No Backlogs)*
+- 🏢 **AI Automation Intern** at **ROPODS (SoC Optimum Pvt. Ltd.)**, Bengaluru *(Jan 2026 – Apr 2026)* — built an *AI-assisted Python/Pytest/Appium test generation framework* using Gemini, Claude & Antigravity APIs, cutting manual QA test-prep time by **~90%**
+- 🏆 **Codegnan Hackathon Winner (Team Lead)** — led a team to 1st place building **[KisanDirect](https://github.com/Shabber10/Farmer-Consumer-App)** (full-stack web + Capacitor 8 Android marketplace)
+- 🌐 Architecting **full-stack & AI agent systems** with **Python, FastAPI, Flask, Django, React, Next.js, TypeScript, Node.js, Express, PostgreSQL, MySQL, and Supabase**
+- 📱 Building **Android & cross-platform mobile apps** with **React Native (Expo), Capacitor 8, Kotlin, and SQLite**
+- 🤖 Exploring **Agentic AI & Applied ML** — Multi-LLM orchestration (Gemini, OpenAI, Claude, Groq), Playwright automation, SHAP/XGBoost explainability, and real-time voice cloning
+- 📍 Based in **Hyderabad / Kurnool, India** — open to **Full-Stack, Python/Backend, AI/GenAI, Mobile, and Automation Engineering** roles
+- 📫 Connect on **[LinkedIn](https://www.linkedin.com/in/shabber-hussain-0895711ab/)** • **[Portfolio](https://shabber.netlify.app/)** • **[Credly](https://www.credly.com/users/shabber10)**
 
 ---
 
@@ -28,22 +29,34 @@
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| **[ConsisTrack (`todo-clock-notes`)](https://github.com/Shabber10/todo-clock-notes)** | Smart productivity, habit, goal & time-tracking Android app with native full-screen alarms, Pomodoro focus mode, app-blocking, and Excel schedule sync ([Download APK](https://github.com/Shabber10/todo-clock-notes/raw/main/apk/ConsisTrack-v2.1.apk)) | `React Native` `Expo` `TypeScript` `Kotlin` `SQLite` |
-| **[StockSense India](https://github.com/Shabber10/StockSence_India)** | Full-stack financial analytics dashboard delivering real-time NSE India quotes, news & AI trading signals for 2,360+ companies | `Python` `Analytics` `AI` |
-| **[Hospital Management System](https://github.com/Shabber10/hospital-management-system)** | Full-stack HMS with role-based dashboards and OTP email authentication | `TypeScript` `React` `Node.js` `Express` `PostgreSQL` |
-| **[NeuralClone AI](https://github.com/Shabber10/NeuralClone-AI)** | Cyberpunk real-time voice cloning studio | `Python` `AI/ML` |
-| **[Interpretable AI (SHAP)](https://github.com/Shabber10/interpretable-ai-shap-framework)** | Explainable ML framework using SHAP values on loan prediction data | `Python` `Flask` `XGBoost` `SHAP` |
-| **[Codegnan Student Portal](https://github.com/Shabber10/codegnan-student-portal)** | Student LMS Portal with Apple-inspired pastel theme and interactive animations | `HTML` `CSS` `UI/UX` |
+| **[CareerPilot AI (`Job-search-Agent`)](https://github.com/Shabber10/Job-search-Agent)** | Autonomous multi-user job discovery, ATS 1-page PDF resume generator, and application portal ([Live Demo](https://shabber-job-portal.onrender.com)) | `Python` `FastAPI` `React` `Supabase` `Playwright` `LLMs` |
+| **[ResumeBuilder AI (`resume-builder-agent`)](https://github.com/Shabber10/resume-builder-agent)** | Standalone ATS 1-page resume agent analyzing GitHub, portfolio, LeetCode & JDs with JD vs General mode ([Live Demo](https://resume-builder-agent-07x8.onrender.com)) | `Python` `FastAPI` `React` `Playwright` `Supabase` |
+| **[KisanDirect (`Farmer-Consumer-App`)](https://github.com/Shabber10/Farmer-Consumer-App)** | Hackathon-winning farmer-to-consumer marketplace with geolocation discovery, Razorpay checkout, 3-language UI & Android app | `React` `Flask` `SQLAlchemy` `JWT` `Capacitor 8` `Razorpay` |
+| **[ConsisTrack (`todo-clock-notes`)](https://github.com/Shabber10/todo-clock-notes)** | Smart productivity, habit, goal & time-tracking Android app with native Kotlin full-screen alarms, Pomodoro & Excel sync ([APK](https://github.com/Shabber10/todo-clock-notes/raw/main/apk/ConsisTrack-v2.1.apk)) | `React Native` `Expo` `TypeScript` `Kotlin` `SQLite` |
+| **[StockSense India](https://github.com/Shabber10/StockSence_India)** | Real-time financial analytics dashboard delivering NSE quotes, news & Gemini AI signals for **2,360+ companies** ([Live Demo](https://stocksence-india.onrender.com)) | `Python` `JavaScript` `Gemini API` `Analytics` |
+| **[CareWeave (`hospital-management-system`)](https://github.com/Shabber10/hospital-management-system)** | Full-stack Hospital Management System with role-based dashboards, scheduling & OTP email auth ([Live Demo](https://hospital-management-system-opal-zeta.vercel.app)) | `TypeScript` `React` `Node.js` `Express` `PostgreSQL` |
+| **[VoiceWeaver v2](https://github.com/Shabber10/voiceweaver-v2)** | Multilingual Edge Neural TTS & Tesseract.js OCR web app with SSML pitch/speed control | `Node.js` `Express` `JavaScript` `Tesseract.js` `TTS` |
+| **[Antigravity-Super-Pack](https://github.com/Shabber10/Antigravity-Super-Pack)** | Zero-secret bundle of 373 AI agent skills, 9 engineering rules, 7 MCP servers & installers ([Handbook](https://github.com/Shabber10/Antigravity-Handbook)) | `JavaScript` `MCP` `AI Agents` |
+| **[NeuralClone AI](https://github.com/Shabber10/NeuralClone-AI)** | Real-time voice cloning and speech synthesis studio built on SV2TTS (Tacotron 2 + WaveRNN) | `Python` `FastAPI` `AI/ML` |
+| **[Interpretable AI (SHAP)](https://github.com/Shabber10/interpretable-ai-shap-framework)** | Explainable ML framework using SHAP values and XGBoost on loan prediction data | `Python` `Flask` `XGBoost` `SHAP` |
+| **[PYQSphere (`Website-for-PYQs`)](https://github.com/Shabber10/Website-for-PYQs)** | National Previous Year Question Papers portal for CBSE, JEE, UPSC, CDS, and State Board exams | `JavaScript` `HTML5` `CSS3` |
+| **[VoteSphere (`Local-Voting-System`)](https://github.com/Shabber10/Local-Voting-System)** | Real-time local voting and rating web platform for classrooms and team sessions | `React` `Python` `Flask` |
+| **[Codegnan Student Portal](https://github.com/Shabber10/codegnan-student-portal)** | Student LMS Portal with Apple-inspired pastel UI and custom CSS animations | `HTML5` `CSS3` `UI/UX` |
 
 ---
 
 ### 📚 Study Guides & Open-Source Resources
 
-- **[ALL-PYQ-Papers](https://github.com/Shabber10/ALL-PYQ-Papers)** — Curated archive of State Board, CBSE, JEE, UPSC-CSE, CAPF, CDS, and NDA previous year question papers
-- **[PYTHON](https://github.com/Shabber10/PYTHON)** — Complete Python notes from scratch
-- **[FLASK](https://github.com/Shabber10/FLASK)** — Flask fundamentals, routing, templates, APIs, and database integration
-- **[DSA-in-Python](https://github.com/Shabber10/DSA-in-Python)** — Data Structures & Algorithms implemented in Python
-- **[MySQL](https://github.com/Shabber10/MySQL)** — Comprehensive MySQL notes covering setup, constraints, CRUD, and advanced queries
+- **[DSA-in-Python](https://github.com/Shabber10/DSA-in-Python)** — Day-by-day Data Structures & Algorithms curriculum in Python & LeetCode patterns
+- **[PYTHON](https://github.com/Shabber10/PYTHON)** — Complete Python notes from scratch (OOP, file handling, practicals)
+- **[FLASK](https://github.com/Shabber10/FLASK)** — Flask fundamentals, routing, templates, REST APIs, and database integration
+- **[DJANGO](https://github.com/Shabber10/DJANGO)** — Django 5.x notes covering MVT architecture, ORM, auth, and REST APIs
+- **[JAVASCRIPT](https://github.com/Shabber10/JAVASCRIPT)** — Modern JavaScript (ES6–ES2024+) and Node.js study notes
+- **[REACTJS](https://github.com/Shabber10/REACTJS)** — React 18/19, TypeScript, hooks, routing, and Vite frontend patterns
+- **[MySQL](https://github.com/Shabber10/MySQL)** — Comprehensive MySQL notes covering constraints, CRUD, and advanced SQL queries
+- **[Git-Git-Hub-Commands](https://github.com/Shabber10/Git-Git-Hub-Commands)** — Reference manual for Git, GitHub workflows, CI/CD, and CLI
+- **[ALL-PYQ-Papers](https://github.com/Shabber10/ALL-PYQ-Papers)** — Curated archive of State Board, CBSE, JEE, UPSC-CSE, CAPF, CDS, and NDA papers
+- **[HR-Interview-Round](https://github.com/Shabber10/HR-Interview-Round)** — Structured HR interview preparation guide by experience level
 
 ---
 
@@ -56,12 +69,12 @@
 </p>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,flask,django,kotlin,androidstudio,sqlite,postgres,mysql,git,github" />
+    <img src="https://skillicons.dev/icons?i=python,fastapi,flask,django,kotlin,androidstudio,sqlite,postgres,mysql,supabase" />
   </a>
 </p>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=vscode,linux,postman,figma,bootstrap" />
+    <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,postman,figma,bootstrap" />
   </a>
 </p>
 
