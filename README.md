@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
   <img src="./github-stats/header-animated.svg" alt="Hi there, I'm Shabber!" width="100%" />
 </div>
 
@@ -127,3 +127,11 @@
     <img src="https://holopin.me/shabber10" alt="An image of @shabber10's Holopin badges, which is a link to view their full Holopin profile" />
   </a>
 </p>
+
+<!-- DEMO_START -->
+## 🎬 Demo
+
+![Demo](assets/demo.gif)
+
+> [Watch HD Video (MP4)](assets/demo.mp4)
+<!-- DEMO_END -->
