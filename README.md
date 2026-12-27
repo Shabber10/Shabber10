@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./github-stats/header-animated.svg" alt="Hi there, I'm Shabber!" width="100%" />
+  <img src="./github-stats/header-animated.svg" alt="Hi there, I'm Shabber Hussain!" width="100%" />
 </div>
 
 <div align="center">
